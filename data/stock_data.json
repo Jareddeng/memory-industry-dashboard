@@ -1,26 +1,18 @@
 {
-  "last_updated": "2026-12-01 03:30:08",
+  "last_updated": "2026-12-02 11:32:48",
   "stocks": [
     {
       "name": "SK Hynix",
       "ticker": "000660.KS",
-      "current_price": 1322000.0,
-      "previous_close": 1237000.0,
-      "change_pct": 6.87,
-      "change_amount": 85000.0,
+      "current_price": 1291000.0,
+      "previous_close": 1260000.0,
+      "change_pct": 2.46,
+      "change_amount": 31000.0,
       "high_52w": 2929631.58,
       "low_52w": 1007493.79,
-      "volume": 2654869,
-      "last_updated": "2026-12-01 03:30:07",
+      "volume": 3940186,
+      "last_updated": "2026-12-02 11:32:47",
       "history": [
-        {
-          "date": "2026-06-01",
-          "close": 2317616.25,
-          "open": 2254845.43,
-          "high": 2351944.04,
-          "low": 2251903.05,
-          "volume": 5602897
-        },
         {
           "date": "2026-06-02",
           "close": 2314673.75,
@@ -1007,34 +999,34 @@
         },
         {
           "date": "2026-12-01",
-          "close": 1322000.0,
+          "close": 1260000.0,
           "open": 1275000.0,
           "high": 1329000.0,
           "low": 1236000.0,
-          "volume": 2654869
+          "volume": 5099314
+        },
+        {
+          "date": "2026-12-02",
+          "close": 1291000.0,
+          "open": 1304000.0,
+          "high": 1332000.0,
+          "low": 1275000.0,
+          "volume": 3940186
         }
       ]
     },
     {
       "name": "Samsung Electronics",
       "ticker": "005930.KS",
-      "current_price": 198100.0,
-      "previous_close": 191700.0,
-      "change_pct": 3.34,
-      "change_amount": 6400.0,
+      "current_price": 195500.0,
+      "previous_close": 193200.0,
+      "change_pct": 1.19,
+      "change_amount": 2300.0,
       "high_52w": 367712.75,
       "low_52w": 169000.0,
-      "volume": 10035925,
-      "last_updated": "2026-12-01 03:30:08",
+      "volume": 17723196,
+      "last_updated": "2026-12-02 11:32:48",
       "history": [
-        {
-          "date": "2026-06-01",
-          "close": 342674.88,
-          "open": 313709.52,
-          "high": 348075.2,
-          "low": 313709.52,
-          "volume": 45052488
-        },
         {
           "date": "2026-06-02",
           "close": 353966.44,
@@ -2021,34 +2013,34 @@
         },
         {
           "date": "2026-12-01",
-          "close": 198100.0,
+          "close": 193200.0,
           "open": 194100.0,
           "high": 198700.0,
           "low": 189200.0,
-          "volume": 10035925
+          "volume": 17916945
+        },
+        {
+          "date": "2026-12-02",
+          "close": 195500.0,
+          "open": 197300.0,
+          "high": 202500.0,
+          "low": 193100.0,
+          "volume": 17723196
         }
       ]
     },
     {
       "name": "Micron Technology",
       "ticker": "MU",
-      "current_price": 690.46,
-      "previous_close": 646.95,
-      "change_pct": 6.73,
-      "change_amount": 43.51,
+      "current_price": 731.58,
+      "previous_close": 690.46,
+      "change_pct": 5.96,
+      "change_amount": 41.12,
       "high_52w": 1254.61,
       "low_52w": 548.13,
-      "volume": 41414300,
-      "last_updated": "2026-12-01 03:30:08",
+      "volume": 36581500,
+      "last_updated": "2026-12-02 11:32:48",
       "history": [
-        {
-          "date": "2026-06-01",
-          "close": 1035.18,
-          "open": 1009.41,
-          "high": 1046.64,
-          "low": 1009.19,
-          "volume": 46552100
-        },
         {
           "date": "2026-06-02",
           "close": 1063.77,
@@ -3055,7 +3047,15 @@
           "open": 674.75,
           "high": 703.5,
           "low": 669.84,
-          "volume": 41414300
+          "volume": 41741800
+        },
+        {
+          "date": "2026-12-01",
+          "close": 731.58,
+          "open": 707.58,
+          "high": 738.3,
+          "low": 686.64,
+          "volume": 36581500
         }
       ]
     }
