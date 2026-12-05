@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 13:29:41",
+  "last_updated": "2026-12-05 08:45:03",
   "stocks": [
     {
       "name": "SK Hynix",
@@ -10,8 +10,8 @@
       "change_amount": -84000.0,
       "high_52w": 2929631.58,
       "low_52w": 1007493.79,
-      "volume": 5964864,
-      "last_updated": "2026-12-04 13:29:41",
+      "volume": 5719607,
+      "last_updated": "2026-12-05 08:45:03",
       "history": [
         {
           "date": "2026-06-04",
@@ -1019,7 +1019,7 @@
           "open": 1387000.0,
           "high": 1431000.0,
           "low": 1245000.0,
-          "volume": 5964864
+          "volume": 5719607
         }
       ]
     },
@@ -1032,8 +1032,8 @@
       "change_amount": -12200.0,
       "high_52w": 367712.72,
       "low_52w": 169000.0,
-      "volume": 27835042,
-      "last_updated": "2026-12-04 13:29:41",
+      "volume": 26210588,
+      "last_updated": "2026-12-05 08:45:03",
       "history": [
         {
           "date": "2026-06-04",
@@ -2041,30 +2041,22 @@
           "open": 207500.0,
           "high": 210500.0,
           "low": 188400.0,
-          "volume": 27835042
+          "volume": 26210588
         }
       ]
     },
     {
       "name": "Micron Technology",
       "ticker": "MU",
-      "current_price": 761.1,
-      "previous_close": 719.51,
-      "change_pct": 5.78,
-      "change_amount": 41.59,
+      "current_price": 727.08,
+      "previous_close": 761.1,
+      "change_pct": -4.47,
+      "change_amount": -34.02,
       "high_52w": 1254.61,
       "low_52w": 548.13,
-      "volume": 34572600,
-      "last_updated": "2026-12-04 13:29:41",
+      "volume": 36169900,
+      "last_updated": "2026-12-05 08:45:03",
       "history": [
-        {
-          "date": "2026-06-04",
-          "close": 995.69,
-          "open": 1006.79,
-          "high": 1036.05,
-          "low": 971.38,
-          "volume": 54917200
-        },
         {
           "date": "2026-06-05",
           "close": 863.74,
@@ -3071,7 +3063,15 @@
           "open": 738.47,
           "high": 774.8,
           "low": 736.01,
-          "volume": 34572600
+          "volume": 34951600
+        },
+        {
+          "date": "2026-12-04",
+          "close": 727.08,
+          "open": 719.5,
+          "high": 743.43,
+          "low": 705.61,
+          "volume": 36169900
         }
       ]
     }
